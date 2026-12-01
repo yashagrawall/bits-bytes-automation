@@ -2,7 +2,7 @@
   "metadata": {
     "project": "SOLE Bits & Bytes Automation (IGIT Sarang)",
     "created_at": "2026-11-18T23:58:00+05:30",
-    "last_updated": "2026-11-28T18:01:09.492015+05:30",
+    "last_updated": "2026-12-01T18:01:05.319437+05:30",
     "drive_ledger_file_id": null
   },
   "news": [
@@ -260,6 +260,19 @@
       "combined_score": 9.5,
       "hash": "c8ef9ceafa540095",
       "date_added": "2026-11-24T18:29:10.502013+05:30"
+    },
+    {
+      "category": "SPACE & ENGINEERING",
+      "title": "Voyager 1 Communicates Across 24 Billion Kilometers Using a 23-Watt Transmitter",
+      "fact": "NASA's Voyager 1 spacecraft, now in interstellar space over 24 billion kilometers from Earth, transmits telemetry back to the Deep Space Network using roughly 23 watts of radio power, comparable to a standard refrigerator light bulb.",
+      "context": "By the time the signal reaches Earth, its power is less than a billionth of a billionth of a watt, requiring 70-meter dish antennas and error-correcting codes to reconstruct each bit.",
+      "source": "NASA Jet Propulsion Laboratory (JPL)",
+      "url": "https://voyager.jpl.nasa.gov/",
+      "relevance_score": 9.5,
+      "popularity_score": 9.5,
+      "combined_score": 9.5,
+      "hash": "b61949ef05d2f349",
+      "date_added": "2026-12-01T18:01:05.319395+05:30"
     }
   ],
   "vocab": [
@@ -328,6 +341,16 @@
       "email_sent": true,
       "is_test_override": false,
       "created_at": "2026-11-28T18:01:09.491967+05:30"
+    },
+    {
+      "package_id": "2026-Dec-W1-Tuesday_facts",
+      "content_type": "facts",
+      "run_date_iso": "2026-12-01",
+      "subject": "[2026-Dec-W1-Tuesday] : Bits & Bytes Social Media Post : Random Facts",
+      "manifest_path": "output/2026-Dec-W1-Tuesday_facts/package_manifest.json",
+      "email_sent": true,
+      "is_test_override": false,
+      "created_at": "2026-12-01T18:01:05.319395+05:30"
     }
   ]
 }
