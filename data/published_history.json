@@ -2,7 +2,7 @@
   "metadata": {
     "project": "SOLE Bits & Bytes Automation (IGIT Sarang)",
     "created_at": "2026-11-18T23:58:00+05:30",
-    "last_updated": "2026-12-02T16:50:01.126762+05:30",
+    "last_updated": "2026-12-02T18:00:46.460395+05:30",
     "drive_ledger_file_id": null
   },
   "news": [
@@ -312,6 +312,30 @@
       "combined_score": 9.4,
       "hash": "d76b6854dcb2e57e",
       "date_added": "2026-11-25T18:00:46.612662+05:30"
+    },
+    {
+      "word": "Perspicacious",
+      "pronunciation": "/ˌpɜː.spɪˈkeɪ.ʃəs/",
+      "part_of_speech": "adjective",
+      "definition": "Having a ready insight into and sharp understanding of subtle things; mentally discerning and perceptive.",
+      "example": "Her perspicacious critique during the SOLE literary debate uncovered the hidden irony in the author's final chapter.",
+      "synonyms": [
+        "astute",
+        "discerning",
+        "shrewd",
+        "perceptive"
+      ],
+      "antonyms": [
+        "obtuse",
+        "unobservant",
+        "naive"
+      ],
+      "etymology": "From Latin 'perspicax' meaning 'sharp-sighted', from 'perspicere' (to look closely into).",
+      "relevance_score": 9.5,
+      "popularity_score": 9.3,
+      "combined_score": 9.4,
+      "hash": "57c0b2ca7caea19d",
+      "date_added": "2026-12-02T18:00:46.460358+05:30"
     }
   ],
   "packages": [
@@ -374,6 +398,16 @@
       "email_sent": true,
       "is_test_override": false,
       "created_at": "2026-12-02T16:50:01.126725+05:30"
+    },
+    {
+      "package_id": "2026-Dec-W1-Wednesday_vocab",
+      "content_type": "vocab",
+      "run_date_iso": "2026-12-02",
+      "subject": "[2026-Dec-W1-Wednesday] : Bits & Bytes Social Media Post : Random Vocabulary / Thesaurus",
+      "manifest_path": "output/2026-Dec-W1-Wednesday_vocab/package_manifest.json",
+      "email_sent": true,
+      "is_test_override": false,
+      "created_at": "2026-12-02T18:00:46.460358+05:30"
     }
   ]
 }
