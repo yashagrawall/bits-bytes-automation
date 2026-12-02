@@ -1,6 +1,6 @@
 ====================================================================
 SOLE (IGIT SARANG) — BITS & BYTES PUBLISHED CONTENT LEDGER
-Last Updated: 2026-12-01T18:01:05.319437+05:30
+Last Updated: 2026-12-02T16:50:01.126762+05:30
 ====================================================================
 
 --- WEEKLY TOP 10 NEWS HIGHLIGHTS (20 items) ---
@@ -25,9 +25,10 @@ Last Updated: 2026-12-01T18:01:05.319437+05:30
 19. [2026-11-28] ‘I am scared’: Careless People author Sarah Wynn-Williams on living under a gag order - and why it’s time to speak out against big tech (The Guardian Books) | URL: https://www.theguardian.com/books/2026/nov/27/careless-people-author-sarah-wynn-williams-the-silence-is-mine-it-doesnt-have-to-be-yours | Hash: 225e6d58414713e6
 20. [2026-11-28] Rahul, Kharge, Akhilesh and Mamata to attend INDIA bloc’s constitution march in Bhopal; Congress awaits venue nod (The Hindu National) | URL: https://www.thehindu.com/news/national/rahul-kharge-akhilesh-and-mamata-to-attend-india-blocs-constitution-march-in-bhopal-congress-awaits-venue-nod/article71754356.ece | Hash: 69fa15565c2d8025
 
---- RANDOM FACTS (2 items) ---
+--- RANDOM FACTS (3 items) ---
 1. [2026-11-24] The First Known Computer Algorithm Was Published With Literary Footnotes Longer Than the Paper Itself: In 1843, Ada Lovelace translated Luigi Menabrea's French article on Charles Babbage's Analytical Engine and appended seven 'Notes' labeled A through G. Her footnotes were nearly three times longer than the original engineering paper and contained Note G, the first published algorithm for computing Bernoulli numbers. | Hash: c8ef9ceafa540095
 2. [2026-12-01] Voyager 1 Communicates Across 24 Billion Kilometers Using a 23-Watt Transmitter: NASA's Voyager 1 spacecraft, now in interstellar space over 24 billion kilometers from Earth, transmits telemetry back to the Deep Space Network using roughly 23 watts of radio power, comparable to a standard refrigerator light bulb. | Hash: b61949ef05d2f349
+3. [2026-12-02] Apollo 11's Guidance Computer Had Less RAM Than a Modern USB-C Charger Controller: The Apollo Guidance Computer that navigated astronauts to the Moon in 1969 operated at 0.043 MHz with just 2,048 words (about 4 KB) of erasable magnetic core memory and 72 KB of hand-woven rope ROM. | Hash: 1ba47ea5a9169bea
 
 --- RANDOM VOCABULARY / THESAURUS (1 items) ---
 1. [2026-11-25] Vellichor (noun): The strange wistfulness and rich atmosphere of used bookstores, filled with thousands of old books you may never have time to read. | Hash: d76b6854dcb2e57e

@@ -2,7 +2,7 @@
   "metadata": {
     "project": "SOLE Bits & Bytes Automation (IGIT Sarang)",
     "created_at": "2026-11-18T23:58:00+05:30",
-    "last_updated": "2026-12-01T18:01:05.319437+05:30",
+    "last_updated": "2026-12-02T16:50:01.126762+05:30",
     "drive_ledger_file_id": null
   },
   "news": [
@@ -273,6 +273,19 @@
       "combined_score": 9.5,
       "hash": "b61949ef05d2f349",
       "date_added": "2026-12-01T18:01:05.319395+05:30"
+    },
+    {
+      "category": "COMPUTING & SPACE",
+      "title": "Apollo 11's Guidance Computer Had Less RAM Than a Modern USB-C Charger Controller",
+      "fact": "The Apollo Guidance Computer that navigated astronauts to the Moon in 1969 operated at 0.043 MHz with just 2,048 words (about 4 KB) of erasable magnetic core memory and 72 KB of hand-woven rope ROM.",
+      "context": "Margaret Hamilton's team designed priority-scheduled flight software so resilient that it recovered cleanly from radar overload alarms minutes before touchdown.",
+      "source": "NASA History Division",
+      "url": "https://www.nasa.gov/history/",
+      "relevance_score": 9.5,
+      "popularity_score": 9.5,
+      "combined_score": 9.5,
+      "hash": "1ba47ea5a9169bea",
+      "date_added": "2026-12-02T16:50:01.126725+05:30"
     }
   ],
   "vocab": [
@@ -351,6 +364,16 @@
       "email_sent": true,
       "is_test_override": false,
       "created_at": "2026-12-01T18:01:05.319395+05:30"
+    },
+    {
+      "package_id": "2026-Dec-W1-Wednesday_facts",
+      "content_type": "facts",
+      "run_date_iso": "2026-12-02",
+      "subject": "[2026-Dec-W1-Wednesday] : Bits & Bytes Social Media Post : Random Facts",
+      "manifest_path": "output/2026-Dec-W1-Wednesday_facts/package_manifest.json",
+      "email_sent": true,
+      "is_test_override": false,
+      "created_at": "2026-12-02T16:50:01.126725+05:30"
     }
   ]
 }
