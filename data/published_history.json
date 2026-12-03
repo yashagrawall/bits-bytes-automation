@@ -2,7 +2,7 @@
   "metadata": {
     "project": "SOLE Bits & Bytes Automation (IGIT Sarang)",
     "created_at": "2026-11-18T23:58:00+05:30",
-    "last_updated": "2026-12-02T18:00:46.460395+05:30",
+    "last_updated": "2026-12-03T20:51:20.211034+05:30",
     "drive_ledger_file_id": null
   },
   "news": [
@@ -336,6 +336,30 @@
       "combined_score": 9.4,
       "hash": "57c0b2ca7caea19d",
       "date_added": "2026-12-02T18:00:46.460358+05:30"
+    },
+    {
+      "word": "Ephemeral",
+      "pronunciation": "/ɪˈfɛm.ər.əl/",
+      "part_of_speech": "adjective",
+      "definition": "Lasting for a very short time; fleeting, transitory, and prized precisely because it does not endure.",
+      "example": "Winter mornings in Sarang have an ephemeral mist over the hostel grounds that vanishes before the first lecture begins.",
+      "synonyms": [
+        "fleeting",
+        "transient",
+        "evanescent",
+        "momentary"
+      ],
+      "antonyms": [
+        "perennial",
+        "enduring",
+        "eternal"
+      ],
+      "etymology": "From Greek 'ephemeros' meaning 'lasting only one day'.",
+      "relevance_score": 9.5,
+      "popularity_score": 9.3,
+      "combined_score": 9.4,
+      "hash": "8341425cafede9d2",
+      "date_added": "2026-12-03T20:51:20.210981+05:30"
     }
   ],
   "packages": [
@@ -408,6 +432,16 @@
       "email_sent": true,
       "is_test_override": false,
       "created_at": "2026-12-02T18:00:46.460358+05:30"
+    },
+    {
+      "package_id": "2026-Dec-W1-Thursday_vocab",
+      "content_type": "vocab",
+      "run_date_iso": "2026-12-03",
+      "subject": "[2026-Dec-W1-Thursday] : Bits & Bytes Social Media Post : Random Vocabulary / Thesaurus",
+      "manifest_path": "output/2026-Dec-W1-Thursday_vocab/package_manifest.json",
+      "email_sent": true,
+      "is_test_override": false,
+      "created_at": "2026-12-03T20:51:20.210981+05:30"
     }
   ]
 }
