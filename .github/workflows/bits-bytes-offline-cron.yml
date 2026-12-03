@@ -1,15 +1,6 @@
 name: SOLE Bits & Bytes — Offline Cloud Automation (Zero Cost)
 
 on:
-  schedule:
-    # Backup safety-net schedule at 18:17 IST (12:47 UTC) — fires 17 min AFTER cron-job.org (18:00 IST).
-    # If cron-job.org already sent at 18:00 IST, already_ran_today() skips cleanly (0 duplicates).
-    # Tuesday 6:17 PM IST (12:47 UTC) — Random Facts
-    - cron: "47 12 * * 2"
-    # Wednesday 6:17 PM IST (12:47 UTC) — Random Vocabulary / Thesaurus
-    - cron: "47 12 * * 3"
-    # Saturday 6:17 PM IST (12:47 UTC) — Weekly Top 10 News Highlights
-    - cron: "47 12 * * 6"
   workflow_dispatch:
     inputs:
       content_type:
