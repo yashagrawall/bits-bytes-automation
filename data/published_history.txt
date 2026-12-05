@@ -1,9 +1,9 @@
 ====================================================================
 SOLE (IGIT SARANG) — BITS & BYTES PUBLISHED CONTENT LEDGER
-Last Updated: 2026-12-03T20:51:20.211034+05:30
+Last Updated: 2026-12-05T18:01:00.491221+05:30
 ====================================================================
 
---- WEEKLY TOP 10 NEWS HIGHLIGHTS (20 items) ---
+--- WEEKLY TOP 10 NEWS HIGHLIGHTS (30 items) ---
 1. [2026-11-21] ‘All human, no AI’ Riemann hypothesis proof out on same day as Claude’s claim (The Hindu Sci-Tech) | URL: https://www.thehindu.com/sci-tech/science/all-human-no-ai-riemann-hypothesis-proof-out-on-same-day-as-claudes-claim/article71727336.ece | Hash: 8fef05d8c13fad19
 2. [2026-11-21] AI cracks math’s most famous problem. Have mathematicians lost a guiding light? (The Hindu Sci-Tech) | URL: https://www.thehindu.com/sci-tech/science/anthropic-scientist-claims-proof-of-maths-most-famous-problem-with-ai-help/article71727161.ece | Hash: cf4a4d5e694453f9
 3. [2026-11-21] Watch | How has ‘Project Cheetah’ progressed in India? (The Hindu Sci-Tech) | URL: https://www.thehindu.com/sci-tech/energy-and-environment/how-has-project-cheetah-progressed-in-india/article66230373.ece | Hash: 6128a1ba32cef95b
@@ -24,6 +24,16 @@ Last Updated: 2026-12-03T20:51:20.211034+05:30
 18. [2026-11-28] Patrick Radden Keefe’s London Falling named Waterstones book of the year (The Guardian Books) | URL: https://www.theguardian.com/books/2026/nov/26/patrick-radden-keefes-london-falling-named-waterstones-book-of-the-year | Hash: 37af707e392c8a6e
 19. [2026-11-28] ‘I am scared’: Careless People author Sarah Wynn-Williams on living under a gag order - and why it’s time to speak out against big tech (The Guardian Books) | URL: https://www.theguardian.com/books/2026/nov/27/careless-people-author-sarah-wynn-williams-the-silence-is-mine-it-doesnt-have-to-be-yours | Hash: 225e6d58414713e6
 20. [2026-11-28] Rahul, Kharge, Akhilesh and Mamata to attend INDIA bloc’s constitution march in Bhopal; Congress awaits venue nod (The Hindu National) | URL: https://www.thehindu.com/news/national/rahul-kharge-akhilesh-and-mamata-to-attend-india-blocs-constitution-march-in-bhopal-congress-awaits-venue-nod/article71754356.ece | Hash: 69fa15565c2d8025
+21. [2026-12-05] India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted (The Hindu Sci-Tech) | URL: https://www.thehindu.com/sci-tech/science/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece | Hash: 08f915d9cb547330
+22. [2026-12-05] Oxford scientists discover a material that breaks a fundamental rule of solar energy (ScienceDaily Tech) | URL: https://www.sciencedaily.com/releases/2026/12/261202080901.htm | Hash: 4f3daa57c6ac07c7
+23. [2026-12-05] UN climate body sets out reforms after collapse of COP31 talks (The Hindu Sci-Tech) | URL: https://www.thehindu.com/sci-tech/energy-and-environment/un-climate-body-sets-out-reforms-after-collapse-of-cop31-talks/article71777407.ece | Hash: 8df04e9881fa9c89
+24. [2026-12-05] Advancements in materials and manufacturing sector key to upcoming ISRO missions, India’s growth: experts (The Hindu Sci-Tech) | URL: https://www.thehindu.com/sci-tech/science/advancements-in-materials-and-manufacturing-sector-key-to-upcoming-isro-missions-indias-growth-experts/article71776301.ece | Hash: ec7b0a148e627b50
+25. [2026-12-05] Scientists grow potatoes in simulated Moon soil with remarkable results (ScienceDaily Tech) | URL: https://www.sciencedaily.com/releases/2026/12/261201005903.htm | Hash: 6a29ad1ab4920aad
+26. [2026-12-05] The European Space Agency is seeking its own human spaceflight program (Ars Technica) | URL: https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/ | Hash: 36c5f2a40f0d0b1a
+27. [2026-12-05] Scientists discover a hidden rule of chemistry that could make fuel cells cheaper (ScienceDaily Tech) | URL: https://www.sciencedaily.com/releases/2026/11/261130075031.htm | Hash: 2267c298a112dad9
+28. [2026-12-05] The best fiction of 2026 (The Guardian Books) | URL: https://www.theguardian.com/books/2026/dec/05/the-best-fiction-of-2026 | Hash: ab0c98dcc7c71f29
+29. [2026-12-05] The best books to read in November and December: new paperbacks from Benjamin Myers, Jeanette Winterson and John Updike (The Guardian Books) | URL: https://www.theguardian.com/books/ng-interactive/2026/nov/13/the-best-books-to-read-in-november-and-december-new-paperbacks-from-benjamin-myers-jeanette-winterson-and-john-updike | Hash: 91a620da20586417
+30. [2026-12-05] BJP trying to establish dictatorship in India: Congress chief Mallikarjun Kharge (The Hindu National) | URL: https://www.thehindu.com/news/national/bjp-trying-to-establish-dictatorship-in-india-congress-chief-mallikarjun-kharge/article71780671.ece | Hash: 86d4fdf05563a8cd
 
 --- RANDOM FACTS (3 items) ---
 1. [2026-11-24] The First Known Computer Algorithm Was Published With Literary Footnotes Longer Than the Paper Itself: In 1843, Ada Lovelace translated Luigi Menabrea's French article on Charles Babbage's Analytical Engine and appended seven 'Notes' labeled A through G. Her footnotes were nearly three times longer than the original engineering paper and contained Note G, the first published algorithm for computing Bernoulli numbers. | Hash: c8ef9ceafa540095

@@ -2,7 +2,7 @@
   "metadata": {
     "project": "SOLE Bits & Bytes Automation (IGIT Sarang)",
     "created_at": "2026-11-18T23:58:00+05:30",
-    "last_updated": "2026-12-03T20:51:20.211034+05:30",
+    "last_updated": "2026-12-05T18:01:00.491221+05:30",
     "drive_ledger_file_id": null
   },
   "news": [
@@ -245,6 +245,126 @@
       "combined_score": 8.5,
       "hash": "69fa15565c2d8025",
       "date_added": "2026-11-28T18:01:09.491967+05:30"
+    },
+    {
+      "category": "SCIENCE & TECH",
+      "headline": "India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted",
+      "summary": "The operationalisation of the NVS-03 will restore functioning of the NavIC constellation, which has been weakened due to repeated failures of atomic clocks and ISRO’s inability to place NVS-02 in its intended orbit",
+      "source": "The Hindu Sci-Tech",
+      "url": "https://www.thehindu.com/sci-tech/science/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece",
+      "relevance_score": 9.2,
+      "popularity_score": 8.6,
+      "combined_score": 8.9,
+      "hash": "08f915d9cb547330",
+      "date_added": "2026-12-05T18:01:00.491180+05:30"
+    },
+    {
+      "category": "COMPUTING",
+      "headline": "Oxford scientists discover a material that breaks a fundamental rule of solar energy",
+      "summary": "Scientists have discovered an unusual semiconductor that strongly absorbs sunlight while reducing the rate of electrical charge loss by approximately 75% compared with conventional materials with similar light absorption. The breakthrough challenges a...",
+      "source": "ScienceDaily Tech",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
+      "relevance_score": 9.1,
+      "popularity_score": 8.6,
+      "combined_score": 8.85,
+      "hash": "4f3daa57c6ac07c7",
+      "date_added": "2026-12-05T18:01:00.491180+05:30"
+    },
+    {
+      "category": "SCIENCE & TECH",
+      "headline": "UN climate body sets out reforms after collapse of COP31 talks",
+      "summary": "As ⁠part of the new approach, UN Climate Change would aim to provide “greater strategic continuity” across the summits to ensure they ‌build on work agreed at previous events",
+      "source": "The Hindu Sci-Tech",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/un-climate-body-sets-out-reforms-after-collapse-of-cop31-talks/article71777407.ece",
+      "relevance_score": 8.9,
+      "popularity_score": 8.6,
+      "combined_score": 8.75,
+      "hash": "8df04e9881fa9c89",
+      "date_added": "2026-12-05T18:01:00.491180+05:30"
+    },
+    {
+      "category": "SCIENCE & TECH",
+      "headline": "Advancements in materials and manufacturing sector key to upcoming ISRO missions, India’s growth: experts",
+      "summary": "Experts underline the importance of cost reduction in future missions",
+      "source": "The Hindu Sci-Tech",
+      "url": "https://www.thehindu.com/sci-tech/science/advancements-in-materials-and-manufacturing-sector-key-to-upcoming-isro-missions-indias-growth-experts/article71776301.ece",
+      "relevance_score": 9.0,
+      "popularity_score": 8.4,
+      "combined_score": 8.7,
+      "hash": "ec7b0a148e627b50",
+      "date_added": "2026-12-05T18:01:00.491180+05:30"
+    },
+    {
+      "category": "COMPUTING",
+      "headline": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+      "summary": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully...",
+      "source": "ScienceDaily Tech",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+      "relevance_score": 8.4,
+      "popularity_score": 9.0,
+      "combined_score": 8.7,
+      "hash": "6a29ad1ab4920aad",
+      "date_added": "2026-12-05T18:01:00.491180+05:30"
+    },
+    {
+      "category": "TECHNOLOGY",
+      "headline": "The European Space Agency is seeking its own human spaceflight program",
+      "summary": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
+      "relevance_score": 8.7,
+      "popularity_score": 8.6,
+      "combined_score": 8.65,
+      "hash": "36c5f2a40f0d0b1a",
+      "date_added": "2026-12-05T18:01:00.491180+05:30"
+    },
+    {
+      "category": "COMPUTING",
+      "headline": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
+      "summary": "Scientists have uncovered a hidden chemical principle that explains why pairs of atoms can outperform individual atoms in critical energy conversion reactions. The discovery, combined with AI-powered material design, could unlock cheaper, more efficient...",
+      "source": "ScienceDaily Tech",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+      "relevance_score": 8.7,
+      "popularity_score": 8.6,
+      "combined_score": 8.65,
+      "hash": "2267c298a112dad9",
+      "date_added": "2026-12-05T18:01:00.491180+05:30"
+    },
+    {
+      "category": "LITERATURE & BOOKS",
+      "headline": "The best fiction of 2026",
+      "summary": "The Guardian’s fiction editor picks the highlights of the year, from Emma Cline’s bravura Switzy and Luke Kennard’s laugh-out-loud Black Bag to M John Harrison’s brilliantly strange Booker-winner The End of Everything In a year dominated by anxieties over...",
+      "source": "The Guardian Books",
+      "url": "https://www.theguardian.com/books/2026/dec/05/the-best-fiction-of-2026",
+      "relevance_score": 8.5,
+      "popularity_score": 8.6,
+      "combined_score": 8.55,
+      "hash": "ab0c98dcc7c71f29",
+      "date_added": "2026-12-05T18:01:00.491180+05:30"
+    },
+    {
+      "category": "LITERATURE & BOOKS",
+      "headline": "The best books to read in November and December: new paperbacks from Benjamin Myers, Jeanette Winterson and John Updike",
+      "summary": "Looking for a new reading recommendation? Here are some must-read new paperbacks, from an experimental novel about a German actor to a study of how the arts can boost our health * Continue reading...",
+      "source": "The Guardian Books",
+      "url": "https://www.theguardian.com/books/ng-interactive/2026/nov/13/the-best-books-to-read-in-november-and-december-new-paperbacks-from-benjamin-myers-jeanette-winterson-and-john-updike",
+      "relevance_score": 8.5,
+      "popularity_score": 8.6,
+      "combined_score": 8.55,
+      "hash": "91a620da20586417",
+      "date_added": "2026-12-05T18:01:00.491180+05:30"
+    },
+    {
+      "category": "INDIA & POLICY",
+      "headline": "BJP trying to establish dictatorship in India: Congress chief Mallikarjun Kharge",
+      "summary": "\"They [BJP] are making every effort to become dictators. What [Benito] Mussolini did in Italy, [Adolph] Hitler did in Germany, these people are doing here,\" Mallikarjun Kharge said",
+      "source": "The Hindu National",
+      "url": "https://www.thehindu.com/news/national/bjp-trying-to-establish-dictatorship-in-india-congress-chief-mallikarjun-kharge/article71780671.ece",
+      "relevance_score": 8.7,
+      "popularity_score": 8.3,
+      "combined_score": 8.5,
+      "hash": "86d4fdf05563a8cd",
+      "date_added": "2026-12-05T18:01:00.491180+05:30"
     }
   ],
   "facts": [
@@ -442,6 +562,16 @@
       "email_sent": true,
       "is_test_override": false,
       "created_at": "2026-12-03T20:51:20.210981+05:30"
+    },
+    {
+      "package_id": "2026-Dec-W1-Saturday_news",
+      "content_type": "news",
+      "run_date_iso": "2026-12-05",
+      "subject": "[2026-Dec-W1-Saturday] : Bits & Bytes Social Media Post : Weekly Top 10 News Highlights",
+      "manifest_path": "output/2026-Dec-W1-Saturday_news/package_manifest.json",
+      "email_sent": true,
+      "is_test_override": false,
+      "created_at": "2026-12-05T18:01:00.491180+05:30"
     }
   ]
 }
