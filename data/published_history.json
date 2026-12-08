@@ -2,7 +2,7 @@
   "metadata": {
     "project": "SOLE Bits & Bytes Automation (IGIT Sarang)",
     "created_at": "2026-11-18T23:58:00+05:30",
-    "last_updated": "2026-12-05T18:01:00.491221+05:30",
+    "last_updated": "2026-12-08T18:00:49.810115+05:30",
     "drive_ledger_file_id": null
   },
   "news": [
@@ -406,6 +406,19 @@
       "combined_score": 9.5,
       "hash": "1ba47ea5a9169bea",
       "date_added": "2026-12-02T16:50:01.126725+05:30"
+    },
+    {
+      "category": "MATHEMATICS & INDIA",
+      "title": "Ancient Indian Prosody Inspired Binary-Like Combinatorics Centuries Before Modern Computers",
+      "fact": "Around the 3rd to 2nd century BCE, Indian scholar Pingala analyzed Sanskrit poetic meters using short (laghu) and long (guru) syllables in his treatise Chandahshastra, producing a systematic binary enumeration and what later became known as Pascal's triangle (Meru Prastara).",
+      "context": "Poetry and discrete mathematics evolved together in classical India, where memorizing exact syllable counts required algorithmic notation.",
+      "source": "Indian Journal of History of Science",
+      "url": "https://insa.nic.in/",
+      "relevance_score": 9.6,
+      "popularity_score": 9.3,
+      "combined_score": 9.45,
+      "hash": "6f2de1cb34036d4f",
+      "date_added": "2026-12-08T18:00:49.810076+05:30"
     }
   ],
   "vocab": [
@@ -572,6 +585,16 @@
       "email_sent": true,
       "is_test_override": false,
       "created_at": "2026-12-05T18:01:00.491180+05:30"
+    },
+    {
+      "package_id": "2026-Dec-W2-Tuesday_facts",
+      "content_type": "facts",
+      "run_date_iso": "2026-12-08",
+      "subject": "[2026-Dec-W2-Tuesday] : Bits & Bytes Social Media Post : Random Facts",
+      "manifest_path": "output/2026-Dec-W2-Tuesday_facts/package_manifest.json",
+      "email_sent": true,
+      "is_test_override": false,
+      "created_at": "2026-12-08T18:00:49.810076+05:30"
     }
   ]
 }
