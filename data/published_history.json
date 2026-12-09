@@ -2,7 +2,7 @@
   "metadata": {
     "project": "SOLE Bits & Bytes Automation (IGIT Sarang)",
     "created_at": "2026-11-18T23:58:00+05:30",
-    "last_updated": "2026-12-08T18:00:49.810115+05:30",
+    "last_updated": "2026-12-09T18:00:47.562018+05:30",
     "drive_ledger_file_id": null
   },
   "news": [
@@ -493,6 +493,30 @@
       "combined_score": 9.4,
       "hash": "8341425cafede9d2",
       "date_added": "2026-12-03T20:51:20.210981+05:30"
+    },
+    {
+      "word": "Equanimity",
+      "pronunciation": "/ˌɛk.wəˈnɪm.ɪ.ti/",
+      "part_of_speech": "noun",
+      "definition": "Mental calmness, composure, and evenness of temper, especially in a high-pressure or difficult situation.",
+      "example": "Debugging a segmentation fault ten minutes before the lab evaluation requires rare equanimity.",
+      "synonyms": [
+        "composure",
+        "poise",
+        "serenity",
+        "aplomb"
+      ],
+      "antonyms": [
+        "agitation",
+        "anxiety",
+        "discomposure"
+      ],
+      "etymology": "From Latin 'aequanimitas', from 'aequus' (even) + 'animus' (mind).",
+      "relevance_score": 9.5,
+      "popularity_score": 9.3,
+      "combined_score": 9.4,
+      "hash": "a04ec35fafbb61c6",
+      "date_added": "2026-12-09T18:00:47.561984+05:30"
     }
   ],
   "packages": [
@@ -595,6 +619,16 @@
       "email_sent": true,
       "is_test_override": false,
       "created_at": "2026-12-08T18:00:49.810076+05:30"
+    },
+    {
+      "package_id": "2026-Dec-W2-Wednesday_vocab",
+      "content_type": "vocab",
+      "run_date_iso": "2026-12-09",
+      "subject": "[2026-Dec-W2-Wednesday] : Bits & Bytes Social Media Post : Random Vocabulary / Thesaurus",
+      "manifest_path": "output/2026-Dec-W2-Wednesday_vocab/package_manifest.json",
+      "email_sent": true,
+      "is_test_override": false,
+      "created_at": "2026-12-09T18:00:47.561984+05:30"
     }
   ]
 }
