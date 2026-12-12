@@ -1,9 +1,9 @@
 ====================================================================
 SOLE (IGIT SARANG) — BITS & BYTES PUBLISHED CONTENT LEDGER
-Last Updated: 2026-12-09T18:00:47.562018+05:30
+Last Updated: 2026-12-12T18:00:50.855234+05:30
 ====================================================================
 
---- WEEKLY TOP 10 NEWS HIGHLIGHTS (30 items) ---
+--- WEEKLY TOP 10 NEWS HIGHLIGHTS (40 items) ---
 1. [2026-11-21] ‘All human, no AI’ Riemann hypothesis proof out on same day as Claude’s claim (The Hindu Sci-Tech) | URL: https://www.thehindu.com/sci-tech/science/all-human-no-ai-riemann-hypothesis-proof-out-on-same-day-as-claudes-claim/article71727336.ece | Hash: 8fef05d8c13fad19
 2. [2026-11-21] AI cracks math’s most famous problem. Have mathematicians lost a guiding light? (The Hindu Sci-Tech) | URL: https://www.thehindu.com/sci-tech/science/anthropic-scientist-claims-proof-of-maths-most-famous-problem-with-ai-help/article71727161.ece | Hash: cf4a4d5e694453f9
 3. [2026-11-21] Watch | How has ‘Project Cheetah’ progressed in India? (The Hindu Sci-Tech) | URL: https://www.thehindu.com/sci-tech/energy-and-environment/how-has-project-cheetah-progressed-in-india/article66230373.ece | Hash: 6128a1ba32cef95b
@@ -34,6 +34,16 @@ Last Updated: 2026-12-09T18:00:47.562018+05:30
 28. [2026-12-05] The best fiction of 2026 (The Guardian Books) | URL: https://www.theguardian.com/books/2026/dec/05/the-best-fiction-of-2026 | Hash: ab0c98dcc7c71f29
 29. [2026-12-05] The best books to read in November and December: new paperbacks from Benjamin Myers, Jeanette Winterson and John Updike (The Guardian Books) | URL: https://www.theguardian.com/books/ng-interactive/2026/nov/13/the-best-books-to-read-in-november-and-december-new-paperbacks-from-benjamin-myers-jeanette-winterson-and-john-updike | Hash: 91a620da20586417
 30. [2026-12-05] BJP trying to establish dictatorship in India: Congress chief Mallikarjun Kharge (The Hindu National) | URL: https://www.thehindu.com/news/national/bjp-trying-to-establish-dictatorship-in-india-congress-chief-mallikarjun-kharge/article71780671.ece | Hash: 86d4fdf05563a8cd
+31. [2026-12-12] When the research is fake, the patient suffers: what’s ailing health science publications (The Hindu Sci-Tech) | URL: https://www.thehindu.com/sci-tech/health/when-the-research-is-fake-the-patient-suffers-whats-ailing-health-science-publications/article71711074.ece | Hash: eb63795a1e2e358d
+32. [2026-12-12] OpenAI, Anthropic claim Poincaré conjecture in AI’s year of math miracles (The Hindu Sci-Tech) | URL: https://www.thehindu.com/sci-tech/science/openai-anthropic-claim-smooth-poincare-conjecture-ai-year-math-miracles/article71790920.ece | Hash: f8f0e7bce5946310
+33. [2026-12-12] What India can learn from Nepal about snow leopard conservation (The Hindu Sci-Tech) | URL: https://www.thehindu.com/sci-tech/science/science-newsletter-what-india-can-learn-from-nepal-about-snow-leopard-conservation/article71790694.ece | Hash: ee834f339b4d8789
+34. [2026-12-12] PM Modi four-nation tour LIVE: India, Canada eye trade deal as Modi begins Ottawa leg (The Hindu National) | URL: https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece | Hash: 1add2ad5ea5dac6e
+35. [2026-12-12] After eight years in space, two spacecraft make history at Mercury (ScienceDaily Tech) | URL: https://www.sciencedaily.com/releases/2026/12/261210215136.htm | Hash: ce4be2ee787db35d
+36. [2026-12-12] The next big weight-loss drug is already raising unexpected safety questions (ScienceDaily Tech) | URL: https://www.sciencedaily.com/releases/2026/12/261209060250.htm | Hash: fc622cf472014e8e
+37. [2026-12-12] The best recent science fiction, fantasy and horror - review roundup (The Guardian Books) | URL: https://www.theguardian.com/books/2026/dec/11/the-best-recent-science-fiction-fantasy-and-horror-review-roundup | Hash: 73a79357ceba04a0
+38. [2026-12-12] Lost John le Carré novella featuring George Smiley ‘at his most subtle’ discovered in Oxford (The Guardian Books) | URL: https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford | Hash: b5a87d4883f8154e
+39. [2026-12-12] The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour (ScienceDaily Tech) | URL: https://www.sciencedaily.com/releases/2026/12/261210215139.htm | Hash: 22a6db5247cbc77a
+40. [2026-12-12] For sale: Custom space program, ready to launch (Ars Technica) | URL: https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/ | Hash: f8d6013e079ac8de
 
 --- RANDOM FACTS (4 items) ---
 1. [2026-11-24] The First Known Computer Algorithm Was Published With Literary Footnotes Longer Than the Paper Itself: In 1843, Ada Lovelace translated Luigi Menabrea's French article on Charles Babbage's Analytical Engine and appended seven 'Notes' labeled A through G. Her footnotes were nearly three times longer than the original engineering paper and contained Note G, the first published algorithm for computing Bernoulli numbers. | Hash: c8ef9ceafa540095

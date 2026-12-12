@@ -2,7 +2,7 @@
   "metadata": {
     "project": "SOLE Bits & Bytes Automation (IGIT Sarang)",
     "created_at": "2026-11-18T23:58:00+05:30",
-    "last_updated": "2026-12-09T18:00:47.562018+05:30",
+    "last_updated": "2026-12-12T18:00:50.855234+05:30",
     "drive_ledger_file_id": null
   },
   "news": [
@@ -365,6 +365,126 @@
       "combined_score": 8.5,
       "hash": "86d4fdf05563a8cd",
       "date_added": "2026-12-05T18:01:00.491180+05:30"
+    },
+    {
+      "category": "SCIENCE & TECH",
+      "headline": "When the research is fake, the patient suffers: what’s ailing health science publications",
+      "summary": "There has been an exponential rise in the number of biological and health science publications from India, and alongside this, a massive increase in the number of retracted papers. Unless we treat fabricated research as a public health issue and penalise...",
+      "source": "The Hindu Sci-Tech",
+      "url": "https://www.thehindu.com/sci-tech/health/when-the-research-is-fake-the-patient-suffers-whats-ailing-health-science-publications/article71711074.ece",
+      "relevance_score": 9.6,
+      "popularity_score": 8.6,
+      "combined_score": 9.1,
+      "hash": "eb63795a1e2e358d",
+      "date_added": "2026-12-12T18:00:50.855189+05:30"
+    },
+    {
+      "category": "SCIENCE & TECH",
+      "headline": "OpenAI, Anthropic claim Poincaré conjecture in AI’s year of math miracles",
+      "summary": "An OpenAI internal model and an unreleased version of the Claude AI model have separately claimed to have disproved a version of the Poincare conjecture, which mathematicians had been working on for years",
+      "source": "The Hindu Sci-Tech",
+      "url": "https://www.thehindu.com/sci-tech/science/openai-anthropic-claim-smooth-poincare-conjecture-ai-year-math-miracles/article71790920.ece",
+      "relevance_score": 8.5,
+      "popularity_score": 9.3,
+      "combined_score": 8.9,
+      "hash": "f8f0e7bce5946310",
+      "date_added": "2026-12-12T18:00:50.855189+05:30"
+    },
+    {
+      "category": "SCIENCE & TECH",
+      "headline": "What India can learn from Nepal about snow leopard conservation",
+      "summary": "The Hindu’s weekly Science for All newsletter explains all things Science, without the jargon.",
+      "source": "The Hindu Sci-Tech",
+      "url": "https://www.thehindu.com/sci-tech/science/science-newsletter-what-india-can-learn-from-nepal-about-snow-leopard-conservation/article71790694.ece",
+      "relevance_score": 9.2,
+      "popularity_score": 8.3,
+      "combined_score": 8.75,
+      "hash": "ee834f339b4d8789",
+      "date_added": "2026-12-12T18:00:50.855189+05:30"
+    },
+    {
+      "category": "INDIA & POLICY",
+      "headline": "PM Modi four-nation tour LIVE: India, Canada eye trade deal as Modi begins Ottawa leg",
+      "summary": "PM Mark Carney was not present, but PM Modi credited his \"visionary leadership\" for the new energy and momentum in bilateral ties",
+      "source": "The Hindu National",
+      "url": "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece",
+      "relevance_score": 9.1,
+      "popularity_score": 8.3,
+      "combined_score": 8.7,
+      "hash": "1add2ad5ea5dac6e",
+      "date_added": "2026-12-12T18:00:50.855189+05:30"
+    },
+    {
+      "category": "COMPUTING",
+      "headline": "After eight years in space, two spacecraft make history at Mercury",
+      "summary": "BepiColombo has made history after an eight-year journey, successfully deploying two independent spacecraft into orbit around Mercury. The groundbreaking mission will investigate the planet in unprecedented detail, potentially unlocking secrets about its...",
+      "source": "ScienceDaily Tech",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
+      "relevance_score": 8.7,
+      "popularity_score": 8.6,
+      "combined_score": 8.65,
+      "hash": "ce4be2ee787db35d",
+      "date_added": "2026-12-12T18:00:50.855189+05:30"
+    },
+    {
+      "category": "COMPUTING",
+      "headline": "The next big weight-loss drug is already raising unexpected safety questions",
+      "summary": "Retatrutide, an experimental next-generation weight-loss drug, has yet to receive FDA approval, but thousands of people are already obtaining unapproved versions through the gray market. University of Pennsylvania researchers used AI to analyze nearly...",
+      "source": "ScienceDaily Tech",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm",
+      "relevance_score": 8.7,
+      "popularity_score": 8.6,
+      "combined_score": 8.65,
+      "hash": "fc622cf472014e8e",
+      "date_added": "2026-12-12T18:00:50.855189+05:30"
+    },
+    {
+      "category": "LITERATURE & BOOKS",
+      "headline": "The best recent science fiction, fantasy and horror - review roundup",
+      "summary": "Frankenstein Rex by Adam Roberts; The Statuary Gardens by Jacques Abeille; The Best of Adrian Tchaikovsky by Adrian Tchaikovsky; The Evol Algorithm by KM Moke Frankenstein Rex by Adam Roberts (Gollancz, £25) Roberts’s new novel takes off from the notion...",
+      "source": "The Guardian Books",
+      "url": "https://www.theguardian.com/books/2026/dec/11/the-best-recent-science-fiction-fantasy-and-horror-review-roundup",
+      "relevance_score": 8.9,
+      "popularity_score": 8.3,
+      "combined_score": 8.6,
+      "hash": "73a79357ceba04a0",
+      "date_added": "2026-12-12T18:00:50.855189+05:30"
+    },
+    {
+      "category": "LITERATURE & BOOKS",
+      "headline": "Lost John le Carré novella featuring George Smiley ‘at his most subtle’ discovered in Oxford",
+      "summary": "The End of the Line, written in 1968, was found by an academic researching a forgotten TV play and will be published next year An unpublished George Smiley novella by John le Carré has been found in the author’s archive at the University of Oxford’s...",
+      "source": "The Guardian Books",
+      "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
+      "relevance_score": 8.9,
+      "popularity_score": 8.3,
+      "combined_score": 8.6,
+      "hash": "b5a87d4883f8154e",
+      "date_added": "2026-12-12T18:00:50.855189+05:30"
+    },
+    {
+      "category": "COMPUTING",
+      "headline": "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour",
+      "summary": "The Geminid meteor shower is set to light up the night sky on December 13 - 14, with up to 50 meteors per hour and little interference from the Moon. Unlike most meteor showers, the Geminids originate from a mysterious asteroid rather than a comet....",
+      "source": "ScienceDaily Tech",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm",
+      "relevance_score": 8.4,
+      "popularity_score": 8.6,
+      "combined_score": 8.5,
+      "hash": "22a6db5247cbc77a",
+      "date_added": "2026-12-12T18:00:50.855189+05:30"
+    },
+    {
+      "category": "TECHNOLOGY",
+      "headline": "For sale: Custom space program, ready to launch",
+      "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+      "relevance_score": 8.5,
+      "popularity_score": 8.4,
+      "combined_score": 8.45,
+      "hash": "f8d6013e079ac8de",
+      "date_added": "2026-12-12T18:00:50.855189+05:30"
     }
   ],
   "facts": [
@@ -629,6 +749,16 @@
       "email_sent": true,
       "is_test_override": false,
       "created_at": "2026-12-09T18:00:47.561984+05:30"
+    },
+    {
+      "package_id": "2026-Dec-W2-Saturday_news",
+      "content_type": "news",
+      "run_date_iso": "2026-12-12",
+      "subject": "[2026-Dec-W2-Saturday] : Bits & Bytes Social Media Post : Weekly Top 10 News Highlights",
+      "manifest_path": "output/2026-Dec-W2-Saturday_news/package_manifest.json",
+      "email_sent": true,
+      "is_test_override": false,
+      "created_at": "2026-12-12T18:00:50.855189+05:30"
     }
   ]
 }
