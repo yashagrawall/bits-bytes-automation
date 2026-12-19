@@ -2,7 +2,7 @@
   "metadata": {
     "project": "SOLE Bits & Bytes Automation (IGIT Sarang)",
     "created_at": "2026-11-18T23:58:00+05:30",
-    "last_updated": "2026-12-16T18:01:12.414900+05:30",
+    "last_updated": "2026-12-19T18:00:51.706212+05:30",
     "drive_ledger_file_id": null
   },
   "news": [
@@ -485,6 +485,126 @@
       "combined_score": 8.45,
       "hash": "f8d6013e079ac8de",
       "date_added": "2026-12-12T18:00:50.855189+05:30"
+    },
+    {
+      "category": "SCIENCE & TECH",
+      "headline": "Gaganyaan: ISRO conducts new test to validate design of main parachute",
+      "summary": "The space agency said that the test conducted in Sheopur, Madhya Pradesh, was the first time that a two-stage reefing configuration was introduced in a parachute system in India",
+      "source": "The Hindu Sci-Tech",
+      "url": "https://www.thehindu.com/sci-tech/science/gaganyaan-isro-conducts-new-test-to-validate-design-of-main-parachute/article71819784.ece",
+      "relevance_score": 9.6,
+      "popularity_score": 9.0,
+      "combined_score": 9.3,
+      "hash": "26a2b8726f6c2fde",
+      "date_added": "2026-12-19T18:00:51.706169+05:30"
+    },
+    {
+      "category": "SCIENCE & TECH",
+      "headline": "While IPCC scientists wait, nations spend years squabbling over a calendar",
+      "summary": "At the heart of their disagreement is whether the IPCC should publish its reports in time for a global review of climate action due in 2028. India and some other developing countries have argued that doing so would compromise their ability to participate...",
+      "source": "The Hindu Sci-Tech",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/ipcc-scientists-wait-governments-ar7-publishing-schedule-climate-stocktake/article71816487.ece",
+      "relevance_score": 9.2,
+      "popularity_score": 8.6,
+      "combined_score": 8.9,
+      "hash": "d639342a4b901e47",
+      "date_added": "2026-12-19T18:00:51.706169+05:30"
+    },
+    {
+      "category": "COMPUTING",
+      "headline": "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
+      "summary": "NASA’s Hubble Space Telescope has captured a glittering sea of stars near the heart of the Milky Way, preparing the way for Roman’s search for hidden planets and black holes. Combining data from both telescopes could reveal some of the deepest secrets of...",
+      "source": "ScienceDaily Tech",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214013827.htm",
+      "relevance_score": 8.7,
+      "popularity_score": 9.0,
+      "combined_score": 8.85,
+      "hash": "c581e79f1e995fe1",
+      "date_added": "2026-12-19T18:00:51.706169+05:30"
+    },
+    {
+      "category": "SCIENCE & TECH",
+      "headline": "Applied mathematics and computation drive technological innovation, says ISRO scientist",
+      "summary": "President of ISMMACS B. V. Rathish Kumar observed that emerging fields such as reduced-order modelling, artificial intelligence and large language models were fundamentally rooted in mathematics.",
+      "source": "The Hindu Sci-Tech",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/applied-mathematics-and-computation-drive-technological-innovation-says-isro-scientist/article71834038.ece",
+      "relevance_score": 8.9,
+      "popularity_score": 8.6,
+      "combined_score": 8.75,
+      "hash": "45aaebae42f41350",
+      "date_added": "2026-12-19T18:00:51.706169+05:30"
+    },
+    {
+      "category": "LITERATURE & BOOKS",
+      "headline": "Meta planned to scan and destroy books to train AI systems, documents show",
+      "summary": "Tech company’s ‘destructive scanning’ project allegedly aimed to digitise as many as 20m books Meta drew up plans to strip millions of printed books of their spines and scan them to train its artificial intelligence systems, according to documents unsealed...",
+      "source": "The Guardian Books",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
+      "relevance_score": 8.5,
+      "popularity_score": 9.0,
+      "combined_score": 8.75,
+      "hash": "c608722385b213c7",
+      "date_added": "2026-12-19T18:00:51.706169+05:30"
+    },
+    {
+      "category": "COMPUTING",
+      "headline": "Your voice may reveal how fast your brain and body are aging",
+      "summary": "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals whose voices and speech patterns appeared...",
+      "source": "ScienceDaily Tech",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+      "relevance_score": 8.4,
+      "popularity_score": 9.0,
+      "combined_score": 8.7,
+      "hash": "968a1d453d5ac5c6",
+      "date_added": "2026-12-19T18:00:51.706169+05:30"
+    },
+    {
+      "category": "LITERATURE & BOOKS",
+      "headline": "Kink, wine or walking: which of the new book clubs is right for you?",
+      "summary": "Reading groups have had a glow up. As a serial attender, here’s my guide to the best of the bunch - and my surefire rules for success One of my book clubs recently met to discuss Laurie Lee’s Village Christmas , a romantic but never sentimental look at the...",
+      "source": "The Guardian Books",
+      "url": "https://www.theguardian.com/books/2026/dec/19/kink-wine-or-walking-which-of-the-new-book-clubs-is-right-for-you",
+      "relevance_score": 8.9,
+      "popularity_score": 8.3,
+      "combined_score": 8.6,
+      "hash": "7c29785f2092ee21",
+      "date_added": "2026-12-19T18:00:51.706169+05:30"
+    },
+    {
+      "category": "INDIA & POLICY",
+      "headline": "Chalapathi University showcases 245 innovations at Innoverse 2026",
+      "summary": "Photo being uploaded The exhibits, spread across three blocks, have been presented by the Schools of Computing Sciences, Engineering, Pharmaceutical Sciences, and Business and Management. Students from 25 educational institutions in Guntur district are...",
+      "source": "The Hindu National",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/chalapathi-university-showcases-245-innovations-at-innoverse-2026/article71834688.ece",
+      "relevance_score": 8.7,
+      "popularity_score": 8.3,
+      "combined_score": 8.5,
+      "hash": "5747dbbe37038077",
+      "date_added": "2026-12-19T18:00:51.706169+05:30"
+    },
+    {
+      "category": "COMPUTING",
+      "headline": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
+      "summary": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling, an Australian - U.K. research team discovered that the traditional explanation of how electrons behave inside molecules,...",
+      "source": "ScienceDaily Tech",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
+      "relevance_score": 8.7,
+      "popularity_score": 8.3,
+      "combined_score": 8.5,
+      "hash": "7cceaa4c5747ded7",
+      "date_added": "2026-12-19T18:00:51.706169+05:30"
+    },
+    {
+      "category": "INDIA & POLICY",
+      "headline": "Jeeva-Suyathra Mission: Keralam targets zero road fatalities by 2047",
+      "summary": "Ministers also call for boosting emergency care and coordinated response among health, transport, police, and local bodies to create safer roads across the State.",
+      "source": "The Hindu National",
+      "url": "https://www.thehindu.com/news/national/kerala/jeeva-suyathra-mission-keralam-targets-zero-road-fatalities-by-2047/article71834868.ece",
+      "relevance_score": 8.4,
+      "popularity_score": 8.6,
+      "combined_score": 8.5,
+      "hash": "4a3c80bbf1bd21f4",
+      "date_added": "2026-12-19T18:00:51.706169+05:30"
     }
   ],
   "facts": [
@@ -816,6 +936,16 @@
       "email_sent": true,
       "is_test_override": false,
       "created_at": "2026-12-16T18:01:12.414857+05:30"
+    },
+    {
+      "package_id": "2026-Dec-W3-Saturday_news",
+      "content_type": "news",
+      "run_date_iso": "2026-12-19",
+      "subject": "[2026-Dec-W3-Saturday] : Bits & Bytes Social Media Post : Weekly Top 10 News Highlights",
+      "manifest_path": "output/2026-Dec-W3-Saturday_news/package_manifest.json",
+      "email_sent": true,
+      "is_test_override": false,
+      "created_at": "2026-12-19T18:00:51.706169+05:30"
     }
   ]
 }
